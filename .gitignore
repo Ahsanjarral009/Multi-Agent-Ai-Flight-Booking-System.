@@ -1,0 +1,23 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+llm_api_key.txt
+
+# Python environments and generated files
+langgraph_env*/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime data and logs
+*.log
+travel_plans/
+
+# Frontend dependencies and build output
+web/node_modules/
+web/.next/
+web/out/
+web/coverage/
